@@ -12,3 +12,4 @@ jenkins     IN  A       10.0.10.221
 www     IN  A       10.0.10.221
 @     IN  A       10.0.10.221
 nowy     IN  A       10.0.10.223
+testowy  IN  A       10.0.10.123
